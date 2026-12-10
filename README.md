@@ -4,7 +4,7 @@
 
 A whole academic year in one PDF, built for e-ink tablets (although it also prints well!). Every page has a row of tabs down the right edge for quick navigation. Every date is a link, every week number is a link, and every dated page has a breadcrumb trail and ‹ › arrows. On a tablet you tap your way around it like an app.
 
-**[Build your own →](https://thescholium.github.io/scholium-folio/)** It runs in your browser. Pick the start month, Sunday or Monday weeks, a page a day or weeks only, and type your courses; their names go on the tabs. No courses? Remove them all and you get a planner with no course tabs, sections or term map. If you're tech savvy you can tweak other things too!
+**[Build your own →](https://thescholium.github.io/folio/)** It runs in your browser. Pick the start month, Sunday or Monday weeks, a page a day or weeks only, and type your courses; their names go on the tabs. No courses? Remove them all and you get a planner with no course tabs, sections or term map. If you're tech savvy you can tweak other things too!
 
 ![Eight pages of the Folio: cover, index, year, term map, month, week, day and a course section](docs/preview.png)
 
